@@ -1,0 +1,15 @@
+.venvattend/
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+.*.sw?
+.*.swo
+.*.swp
+.vscode/
+.idea/
+
